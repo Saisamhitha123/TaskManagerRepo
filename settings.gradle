@@ -1,0 +1,13 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+rootProject.name = 'TaskManager'
+
+include 'services:user-service'
+include 'services:task-management-service'
+include 'services:notification-service'
+include 'services:team-project-management-service'

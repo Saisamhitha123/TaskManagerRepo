@@ -1,0 +1,15 @@
+pluginManagement {
+    repositories {
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+
+rootProject.name = 'services'
+
+include 'services:user-service'
+include 'task-management-service'
+include 'task-management-service'
+include 'services:team-project-management-service'
+
