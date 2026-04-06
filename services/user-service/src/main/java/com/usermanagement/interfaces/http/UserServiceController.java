@@ -17,6 +17,10 @@ import org.springframework.web.bind.annotation.*;
 import java.util.UUID;
 
 @RestController("/v1")
+
+
+
+
 public class UserServiceController {
 
     private static final Logger log = LoggerFactory.getLogger(UserServiceController.class);
